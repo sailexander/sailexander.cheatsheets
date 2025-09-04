@@ -1,1 +1,1 @@
-# sailexander.cheatsheets
+# A collection of usefull stuff
